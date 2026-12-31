@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>扫雷 Minesweeper</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <h1><span class="emoji">💣</span> 扫雷</h1>
+    <div class="difficulty" id="difficulty">
+      <button data-level="easy">初级 · 10雷</button>
+      <button data-level="medium">中级 · 40雷</button>
+      <button data-level="hard">高级 · 99雷</button>
+    </div>
+    <div class="frame">
+      <div class="status">
+        <div class="lcd" id="mines">010</div>
+        <button class="reset" id="reset" title="重新开始">🙂</button>
+        <div class="lcd" id="time">000</div>
+      </div>
+      <div class="board" id="board"></div>
+    </div>
+    <div class="tips">
+      左键点击翻开 · 右键 / 长按插旗 · 首次点击必定安全<br />
+      数字 = 周围 8 格内地雷数量，翻开所有非地雷格子即可获胜
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+</body>
+</html>
